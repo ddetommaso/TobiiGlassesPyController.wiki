@@ -20,7 +20,7 @@ python
 [DEBUG]: Discover request sent to ('ff02::1', 13006) on interface```
 ```
 
-Once you know the address of the device is preferably to connect with this information.
+Once you know the address of the device is preferably to avoid using the discovery process for connecting.
 
 # Connecting to the device (IPv4 case)
 If the IPv4 address of the device is 192.168.71.50 then you can connect with:
