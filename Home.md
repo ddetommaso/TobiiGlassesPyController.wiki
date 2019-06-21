@@ -5,17 +5,28 @@ It is compatible with Python 2.x and 3.x versions.
 
 ### Install the controller
 
-The recomended procedure to install the controller is using the pip command. If you do not have already installed in your system, please do.
+The recommended procedure to install the controller is using the pip command. If you do not have already installed in your system, please do.
  
-Then simply type in a terminal the following command:
+Then, simply type in a terminal the following command:
 
 ```
 pip install tobiiglassesctrl
 ```
 
-### Using the controller without installation
-
+### Uninstall the controller
 
 ```
 pip uninstall tobiiglassesctrl
+```
+
+### Using the controller without installation
+
+It is possible to use the controller directly from sources
+
+```
+$ git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController.git
+$ cd TobiiGlassesPyController
+$ python
+>>> from tobiiglassesctrl import TobiiGlassesController
+...
 ```
