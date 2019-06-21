@@ -27,9 +27,7 @@ It is also possible to use the controller directly from sources without installi
 
 ```
 git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController.git
-
 cd TobiiGlassesPyController
-
 python
 
 >>> from tobiiglassesctrl import TobiiGlassesController
