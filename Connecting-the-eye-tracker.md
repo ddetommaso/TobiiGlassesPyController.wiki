@@ -7,5 +7,4 @@ You can check wether the eye-tracker is reachable using ping command:
 
 ```
 ping 192.168.71.50
- 
 ```
