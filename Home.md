@@ -24,9 +24,9 @@ pip uninstall tobiiglassesctrl
 It is possible to use the controller directly from sources
 
 ```
-$ git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController.git
-$ cd TobiiGlassesPyController
-$ python
+git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController.git
+cd TobiiGlassesPyController
+python
 >>> from tobiiglassesctrl import TobiiGlassesController
 ...
 ```
