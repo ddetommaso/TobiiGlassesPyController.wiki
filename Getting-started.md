@@ -20,13 +20,21 @@ python
 [DEBUG]: Discover request sent to ('ff02::1', 13006) on interface```
 ```
 
-# Connecting to the device (IPv4)
-Once you know the address of the device is preferably to connect with this information. If the IPv4 address of the device is 192.168.71.50 then you can connect with:
+Once you know the address of the device is preferably to connect with this information.
+
+# Connecting to the device (IPv4 case)
+If the IPv4 address of the device is 192.168.71.50 then you can connect with:
  
 ```
-python
->>> from tobiiglassesctrl import TobiiGlassesController
 >>> TobiiGlassesController("192.168.71.50")
+[DEBUG]: Connecting to the Tobii Pro Glasses 2 ...
+[DEBUG]: Tobii Pro Glasses 2 successful connected!
+```
+
+# Connecting to the device (IPv6 case)
+If the IPv4 address of the device is fe80::76fe:48ff:ffff:ffff and the interface is eth0 then you can connect with:
+```
+>>> TobiiGlassesController("fe80::76fe:48ff:ffff:ffff%eth0")
 [DEBUG]: Connecting to the Tobii Pro Glasses 2 ...
 [DEBUG]: Tobii Pro Glasses 2 successful connected!
 ```
