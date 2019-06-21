@@ -18,6 +18,6 @@ You can check whether the eye-tracker replies using ping:
 ping6 ff02::1%eth0
 ```
 
-Replace 'eth0' with the interface name you are actually using.
+replacing 'eth0' with the interface name you are actually using.
 
 It is also possible to use ethernet connection with an IPv4 address. In this case be sure that a DHCP IPv4 server is running in the host PC when you connect psychically the eye-tracker.      
