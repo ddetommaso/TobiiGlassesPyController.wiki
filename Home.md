@@ -5,7 +5,8 @@ It is compatible with Python 2.x and 3.x versions.
 
 ### Install the controller
 
-The recomended procedure to install the controller is using the pip command. If you do not have already installed in your system, please do. Then simply type in a terminal the following command:
+The recomended procedure to install the controller is using the pip command. If you do not have already installed in your system, please do. 
+Then simply type in a terminal the following command:
 
 ```
 pip install tobiiglassesctrl
