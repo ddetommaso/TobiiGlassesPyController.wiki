@@ -21,7 +21,7 @@ pip uninstall tobiiglassesctrl
 
 ### Using the controller without installation
 
-It is possible to use the controller directly from sources
+It is also possible to use the controller directly from sources without installing it in your system.
 
 ```
 git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController.git
