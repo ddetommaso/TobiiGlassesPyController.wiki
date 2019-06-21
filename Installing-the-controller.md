@@ -6,13 +6,3 @@ It is compatible with Python 2.x and 3.x versions.
 ```
 pip install tobiiglassesctrl
 ```
-
-### Installing the controller from sources
-
-```
-git clone --recursive https://github.com/ddetommaso/TobiiGlassesPyController
-
-cd TobiiGlassesPyController
-
-python setup.py install
-```
