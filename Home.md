@@ -1,4 +1,6 @@
-## TobiiGlassesPyController: a Python controller for using Tobii Pro Glasses 2 mobile eye-tracker
+## TobiiGlassesPyController: 
+
+a Python controller for using the Tobii Pro Glasses 2 mobile eye-tracker
 
 The TobiiGlassesPyController can be installed on GNU/Linux, OSX and Windows operating systems.
 It is compatible with Python 2.x and 3.x versions.
